@@ -1,0 +1,11 @@
+# Ignorer tous les fichiers CSV (les datasets)
+*.csv
+
+# Ignorer le dossier s'ils sont dans un sous-dossier "data"
+data/
+
+# Ignorer les fichiers temporaires Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
